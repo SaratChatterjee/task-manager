@@ -1,0 +1,44 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+// Bootstrap overrides must come before Bootstrap
+$primary: #4f46e5;
+$success: #16a34a;
+$warning: #f59e0b;
+$danger: #dc2626;
+
+// Import Bootstrap
+@import "bootstrap";
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.card {
+  border-radius: 0.75rem;
+}
+
+.table {
+  background: white;
+}
+
+.badge-status {
+  padding: 0.4em 0.6em;
+  font-size: 0.85rem;
+  border-radius: 0.5rem;
+}
+
+.card {
+  border: none;
+}
+
+input.form-control {
+  padding: 0.75rem;
+}

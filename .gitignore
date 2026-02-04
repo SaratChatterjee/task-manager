@@ -1,0 +1,14 @@
+/log/*
+/tmp/*
+/storage/*
+/node_modules
+/vendor/bundle
+/public/assets
+/db/*.sqlite3
+.env
+.env.*
+/config/master.key
+/elasticsearch/data
+/elasticsearch/nodes
+/tmp/elasticsearch
+/esdata

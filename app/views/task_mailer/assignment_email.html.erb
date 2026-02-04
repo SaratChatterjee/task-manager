@@ -1,0 +1,11 @@
+<h3>New Task Assigned</h3>
+
+<p>Hello <strong><%= @user.name %></strong>,</p>
+
+<p>You have been assigned a new task.</p>
+
+<p><strong>Title:</strong> <%= @task.title %></p>
+<p><strong>Description:</strong> <%= @task.description.presence || "Not provided" %></p>
+<p><strong>Due Date:</strong> <%= @task.due_date || "Not specified" %></p>
+
+<p>Regards,<br>Task Manager</p>
